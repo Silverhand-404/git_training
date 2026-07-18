@@ -1,4 +1,10 @@
 Version 1
 Dartanyan Branch
 Master Branch
+
+Version from both branches
+<<<<<<< HEAD
 Master 777
+=======
+Conflict 666
+>>>>>>> conflict_branch
